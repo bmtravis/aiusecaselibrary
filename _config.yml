@@ -8,3 +8,6 @@ aux_links:
   Template Repository: https://github.com/just-the-docs/just-the-docs-template
 baseurl: "/aiusecaselibrary"
 url: "https://bmtravis.github.io"
+footer_content: >
+  © Fort Lewis College AI Use Case Library.
+  Content is provided for educational and community use.
