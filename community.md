@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Community Use Cases
-nav_order: 5
+nav_order: 6
 ---
 
 # Community Use Cases
