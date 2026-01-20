@@ -20,11 +20,15 @@ This library is designed to make AI use cases easy to explore, understand, and r
 - **[FLC Faculty Use Cases](./faculty.md)**  
   Teaching, curriculum design, assessment, and research workflows.
 
+- **[Student Use Cases](./students.md)**  
+  Coursework, research, productivity, and creative student projects.
+
 - **[FLC Staff Use Cases](./staff.md)**  
   Operations, communications, student support, and administrative work.
 
 - **[Community Use Cases](./community.md)**  
   Local organizations, nonprofits, and small businesses using AI tools.
+
 
 ---
 
